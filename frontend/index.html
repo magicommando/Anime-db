@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ghibli Film Archive</title>
+    <link rel="stylesheet" href="css/retro.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+    
+    <header>
+        <nav id="navbar"></nav>
+        <h1 class="page-title">Studio Ghibli Film Archive</h1>
+        <div class="search-bar">
+    <input id="search-input" type="text" placeholder="Search..." />
+    <button id="search-btn" class="pixel-btn">Go</button>
+</div>
+
+    </header>
+    
+
+    <main>
+        <div id="film-list" class="grid"></div>
+    </main>
+    <button class="pixel-btn">Start</button>
+    <button class="pixel-btn">Search</button>
+    <button class="pixel-btn">Back</button>
+
+    
+
+    
+<div class="pixel-menu">
+    <h3>Menu</h3>
+    <ul>
+        <li><a href="index.html">Films</a></li>
+        <li><a href="characters.html">Characters</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="#" onclick="openModal()">Settings</a></li>
+    </ul>
+</div>
+<div class="modal-overlay" id="modal" style="display:none;">
+    <div class="modal-box">
+        <h2 class="modal-title">Confirm Action</h2>
+        <p class="modal-text">Are you sure you want to continue?</p>
+        <button class="pixel-btn" id="modal-ok">OK</button>
+        <button class="pixel-btn" id="modal-cancel">Cancel</button>
+    </div>
+</div>
+
+</body>
+</html>
