@@ -8,7 +8,7 @@ export async function search(req, res) {
   try {
     const films = (
       await pool.query(
-        "SELECT * FROM films WHERE LOWER(title) LIKE $1 ORDER BY release_year;",
+        "SELECT * FROM films WHERE LOWER(title) LIKE $1 ORDER BY release_date;",
         [`%${q}%`]
       )
     ).rows;
@@ -21,6 +21,7 @@ export async function search(req, res) {
     ).rows;
 
     res.json({ films, characters });
+
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: "Search failed" });

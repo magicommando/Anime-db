@@ -2,9 +2,9 @@ import pkg from "pg";
 const { Pool } = pkg;
 
 export const pool = new Pool({
-  host: "localhost",
+  host: "127.0.0.1",
   port: 5432,
-  user: "your_user",
-  password: "your_password",
+  user: "postgres",
+  password: "newpassword123",
   database: "ghibli_db"
 });
